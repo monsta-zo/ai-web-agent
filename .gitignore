@@ -1,0 +1,7 @@
+.env
+cache.json
+session.json
+*.png
+*.gif
+node_modules/
+trending.md
